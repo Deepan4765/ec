@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Electronics", "slug": "electronics", "icon": "Zap", "color": "bg-blue-100 dark:bg-blue-900" },
+  { "id": 2, "name": "Fashion", "slug": "fashion", "icon": "ShoppingBag", "color": "bg-pink-100 dark:bg-pink-900" },
+  { "id": 3, "name": "Home & Garden", "slug": "home-garden", "icon": "Home", "color": "bg-green-100 dark:bg-green-900" },
+  { "id": 4, "name": "Sports & Outdoors", "slug": "sports", "icon": "Activity", "color": "bg-orange-100 dark:bg-orange-900" },
+  { "id": 5, "name": "Books & Media", "slug": "books", "icon": "Book", "color": "bg-purple-100 dark:bg-purple-900" },
+  { "id": 6, "name": "Beauty & Personal Care", "slug": "beauty", "icon": "Heart", "color": "bg-red-100 dark:bg-red-900" }
+]

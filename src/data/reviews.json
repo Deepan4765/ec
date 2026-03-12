@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "productId": 1,
+    "author": "John Smith",
+    "rating": 5,
+    "date": "2024-02-15",
+    "title": "Amazing sound quality!",
+    "content": "These headphones exceeded my expectations. The noise cancellation is incredible and the battery lasts forever.",
+    "verified": true,
+    "helpful": 24
+  },
+  {
+    "id": 2,
+    "productId": 1,
+    "author": "Sarah Johnson",
+    "rating": 4,
+    "date": "2024-02-10",
+    "title": "Great product, minor comfort issue",
+    "content": "Sound quality is excellent but after 3 hours of wear they get a bit uncomfortable. Overall very satisfied.",
+    "verified": true,
+    "helpful": 15
+  },
+  {
+    "id": 3,
+    "productId": 1,
+    "author": "Mike Davis",
+    "rating": 3,
+    "date": "2024-02-05",
+    "title": "Good but pricey",
+    "content": "They work well but I feel the price is a bit high for what you get. Decent investment though.",
+    "verified": false,
+    "helpful": 8
+  },
+  {
+    "id": 4,
+    "productId": 2,
+    "author": "Emma Wilson",
+    "rating": 5,
+    "date": "2024-02-12",
+    "title": "Perfect for streaming",
+    "content": "Using this for video conferences and streaming. Picture quality is crisp and clear. Very happy!",
+    "verified": true,
+    "helpful": 19
+  },
+  {
+    "id": 5,
+    "productId": 3,
+    "author": "Robert Brown",
+    "rating": 4,
+    "date": "2024-02-08",
+    "title": "Comfortable and sturdy",
+    "content": "Great chair for the price. Very comfortable and the build quality is solid. Highly recommend.",
+    "verified": true,
+    "helpful": 22
+  },
+  {
+    "id": 6,
+    "productId": 4,
+    "author": "Lisa Anderson",
+    "rating": 5,
+    "date": "2024-02-14",
+    "title": "Best running shoes ever",
+    "content": "These shoes are incredibly comfortable. I've run multiple marathons in them. Worth every penny!",
+    "verified": true,
+    "helpful": 31
+  },
+  {
+    "id": 7,
+    "productId": 5,
+    "author": "Tom Martinez",
+    "rating": 4,
+    "date": "2024-02-09",
+    "title": "Nice quality cotton",
+    "content": "Good quality t-shirt. Fits well and fabric feels premium. Washed a few times and still looks great.",
+    "verified": true,
+    "helpful": 12
+  },
+  {
+    "id": 8,
+    "productId": 6,
+    "author": "Jessica Lee",
+    "rating": 5,
+    "date": "2024-02-13",
+    "title": "Smart home game changer",
+    "content": "Installed these bulbs everywhere. Control everything from my phone. Absolutely love the color options!",
+    "verified": true,
+    "helpful": 28
+  }
+]
